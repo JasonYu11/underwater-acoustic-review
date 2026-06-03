@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Mcode internal directories
+.checkpoints/
+.gitstate/
+.mcode-ui/
+.runs/
+.sessions/
+.subagents/
+
+# AI provider config (may contain API keys)
+mcode-config.json
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
